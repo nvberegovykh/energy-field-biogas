@@ -24,7 +24,7 @@ NYC Local Laws 92 and 94 currently define sustainable roofing zones around solar
 4. Meter mass, energy, heat, water, operating burden, and residue quality.
 5. Publish evidence and policy questions before considering deployment.
 
-See [equipment estimate and research funding](docs/funding-estimate.md), [system architecture](docs/architecture.md), [research plan](docs/research-plan.md), [NYC policy note](docs/nyc-policy.md), [budget assumptions](docs/funding-estimate.md), [procurement gates](docs/procurement.md), and [safety scope](docs/safety.md).
+See the [end-to-end concept map](docs/end-to-end-concept.md), [kitchen intake-unit brief](docs/kitchen-unit.md), [equipment estimate and research funding](docs/funding-estimate.md), [system architecture](docs/architecture.md), [research plan](docs/research-plan.md), [NYC policy note](docs/nyc-policy.md), [procurement gates](docs/procurement.md), and [safety scope](docs/safety.md).
 
 ## Run locally
 
@@ -32,4 +32,4 @@ Open `index.html` in a browser or serve this folder as static files. No build st
 
 ## Source material
 
-The attached `compact_kitchen_biogas_concept_design_set_with_prices (1).pdf` was supplied as the source design reference and is not redistributed here. The hero is an AI-generated illustrative visualization, not a depiction of a verified prototype. The line drawing is a code-authored research flow diagram.
+The attached `compact_kitchen_biogas_concept_design_set_with_prices (1).pdf` was supplied as the source design reference and is not redistributed here. The hero and kitchen intake mockup are AI-generated illustrative visualizations, not depictions of verified prototypes. The diagrams are code-authored research flow illustrations.

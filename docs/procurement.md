@@ -4,6 +4,7 @@ Do not purchase process hardware until the feedstock, system capacity, site cond
 
 | Package | Candidate class | Gate before selection |
 | --- | --- | --- |
+| Kitchen intake/sort | Removable food-grade tub, enclosure, standard slides, optional load cells/display | Confirm accessible clearances, cleanability, scale calibration, electrical listing and handling procedure; see [kitchen-unit brief](kitchen-unit.md) |
 | Intake weighing | Industrial scale / load cells | Food-contact / clean-down needs; calibration |
 | Sorting | Washdown-rated screen or separator | Contamination test; pinch-point guarding |
 | Digester | Engineered sealed reactor package | Qualified vendor, pressure design, permits, service |
