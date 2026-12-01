@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 510" role="img" aria-labelledby="title desc">
+<title id="title">M02 dry-side intake and sorting path</title><desc id="desc">Manual pre-check, interlocked guarded feed, size reduction and material sensing, then separate organic, dry-reject and battery or e-waste routes.</desc>
+<rect width="1200" height="510" rx="22" fill="#102c3b"/>
+<text x="44" y="48" fill="#8ed8c9" font-family="monospace" font-size="15" letter-spacing="2">M02 / DRY-SIDE SORTING SCHEMATIC</text>
+<text x="44" y="78" fill="#f3f4ef" font-family="Arial,sans-serif" font-size="17">Proposed sequence from kitchen intake to controlled transfer</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+ <g fill="#e8f3ed" stroke="#75c7b5" stroke-width="2">
+  <rect x="44" y="130" width="190" height="104" rx="14"/><rect x="275" y="130" width="190" height="104" rx="14"/><rect x="506" y="130" width="220" height="104" rx="14"/><rect x="767" y="130" width="190" height="104" rx="14"/>
+ </g>
+ <g fill="#173441" font-size="19" font-weight="700"><text x="139" y="172">01 / CHECK</text><text x="370" y="172">02 / INTERLOCK</text><text x="616" y="172">03 / INSPECT</text><text x="862" y="172">04 / DIVERT</text></g>
+ <g fill="#53686c" font-size="14"><text x="139" y="199">Accepted-items prompt</text><text x="370" y="199">Guarded feed gate</text><text x="616" y="198">Size + optical + metal</text><text x="862" y="199">Material-specific routes</text></g>
+</g>
+<g stroke="#75c7b5" stroke-width="3" fill="none"><path d="M234 182H270"/><path d="M465 182H501"/><path d="M726 182H762"/><path d="M957 182H1006V286"/><path d="M1006 286H235V325"/><path d="M1006 286H600V325"/><path d="M1006 286H960V325"/></g>
+<g fill="#75c7b5"><path d="M269 176l10 6-10 6z"/><path d="M500 176l10 6-10 6z"/><path d="M761 176l10 6-10 6z"/></g>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+ <rect x="44" y="325" width="382" height="130" rx="16" fill="#153f47" stroke="#75c7b5" stroke-width="2"/>
+ <text x="235" y="363" fill="#a4ead7" font-size="18" font-weight="700">ACCEPTED ORGANICS</text><text x="235" y="391" fill="#e1ece5" font-size="14">Closed, cleanable tub → staffed transfer</text><text x="235" y="419" fill="#a4ead7" font-family="monospace" font-size="12">TO SEPARATE M03 PILOT</text>
+ <rect x="450" y="325" width="300" height="130" rx="16" fill="#f1e9d9" stroke="#c89653" stroke-width="2"/>
+ <text x="600" y="363" fill="#664b27" font-size="18" font-weight="700">DRY REJECT</text><text x="600" y="391" fill="#75654c" font-size="14">Plastic / mixed material</text><text x="600" y="419" fill="#967344" font-family="monospace" font-size="12">IDENTIFY + ROUTE</text>
+ <rect x="774" y="325" width="382" height="130" rx="16" fill="#4a3035" stroke="#c88372" stroke-width="2"/>
+ <text x="965" y="363" fill="#f1c0a9" font-size="18" font-weight="700">BATTERY / E-WASTE</text><text x="965" y="391" fill="#f1e4da" font-size="14">No wet path; no crushing or washing</text><text x="965" y="419" fill="#f1c0a9" font-family="monospace" font-size="12">SEALED QUARANTINE + AUTHORIZED COLLECTION</text>
+</g>
+<text x="44" y="484" fill="#9cb4b3" font-family="monospace" font-size="11">CONCEPT FLOW ONLY · CUTTING / SENSORS / DIVERTER REQUIRE HAZARD REVIEW, GUARDING AND VALIDATION</text>
+</svg>

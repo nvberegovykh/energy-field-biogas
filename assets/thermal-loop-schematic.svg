@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+<title id="title">M03 to M05 process and thermal loop</title><desc id="desc">A separately sited sealed digester with gas headspace and slurry has a closed secondary heat loop supplied by a metered electric M04 block. Digester heat maintenance has priority; only measured surplus may pass through an isolated heat exchanger to M05 water storage.</desc>
+<rect width="1200" height="620" rx="22" fill="#102c3b"/>
+<text x="44" y="48" fill="#8ed8c9" font-family="monospace" font-size="15" letter-spacing="2">M03 / M04 / M05 · PROCESS + HEAT PRIORITY</text>
+<text x="44" y="78" fill="#f3f4ef" font-family="Arial,sans-serif" font-size="17">Working-volume and energy recovery are not established by the enclosure drawing</text>
+<g font-family="Arial,sans-serif">
+ <rect x="58" y="140" width="466" height="360" rx="20" fill="#e8f3ed" stroke="#75c7b5" stroke-width="3"/>
+ <text x="291" y="177" text-anchor="middle" fill="#173441" font-size="20" font-weight="700">M03 · SEALED PILOT VESSEL</text>
+ <path d="M90 205h402v90H90z" fill="#edc78e"/><text x="291" y="243" text-anchor="middle" fill="#654e2a" font-size="18" font-weight="700">HEADSPACE / GAS SAMPLE</text><text x="291" y="270" text-anchor="middle" fill="#806846" font-size="13">Composition + flow require calibrated measurement</text>
+ <path d="M90 295h402v170H90z" fill="#75c7b5"/><text x="291" y="357" text-anchor="middle" fill="#123441" font-size="20" font-weight="700">SLURRY / DIGESTATE</text><text x="291" y="385" text-anchor="middle" fill="#214c51" font-size="14">Temperature · sample · mix provision</text><text x="291" y="425" text-anchor="middle" fill="#214c51" font-family="monospace" font-size="12">WORKING VOLUME TBD</text>
+ <rect x="82" y="482" width="454" height="34" rx="8" fill="#41565a"/><text x="309" y="504" text-anchor="middle" fill="#eef3ec" font-size="13">SECONDARY CONTAINMENT + INSULATED OUTER CASE · CONCEPT</text>
+ <rect x="626" y="146" width="205" height="100" rx="15" fill="#f1e9d9" stroke="#c89653" stroke-width="2"/><text x="728" y="185" text-anchor="middle" fill="#664b27" font-size="18" font-weight="700">M04 · METERED</text><text x="728" y="213" text-anchor="middle" fill="#75654c" font-size="14">electric heat input</text>
+ <rect x="894" y="146" width="245" height="100" rx="15" fill="#e8f3ed" stroke="#75c7b5" stroke-width="2"/><text x="1016" y="185" text-anchor="middle" fill="#173441" font-size="18" font-weight="700">CLOSED LOOP</text><text x="1016" y="213" text-anchor="middle" fill="#53686c" font-size="14">pump + heat exchanger</text>
+ <rect x="894" y="340" width="245" height="116" rx="15" fill="#e8f3ed" stroke="#75c7b5" stroke-width="2"/><text x="1016" y="380" text-anchor="middle" fill="#173441" font-size="18" font-weight="700">M05 · INDIRECT HX</text><text x="1016" y="408" text-anchor="middle" fill="#53686c" font-size="14">isolated water storage</text><text x="1016" y="434" text-anchor="middle" fill="#53686c" font-size="12">no process-fluid contact</text>
+ <text x="727" y="304" text-anchor="middle" fill="#f1c0a9" font-size="14" font-weight="700">PRIORITY 1</text><text x="727" y="326" text-anchor="middle" fill="#d6e0da" font-size="13">maintain process temperature</text>
+ <text x="1016" y="292" text-anchor="middle" fill="#a4ead7" font-size="14" font-weight="700">PRIORITY 2</text><text x="1016" y="314" text-anchor="middle" fill="#d6e0da" font-size="13">preheat only measured surplus</text>
+</g>
+<g fill="none" stroke="#75c7b5" stroke-width="4"><path d="M524 310H572V198H620"/><path d="M831 196H884"/><path d="M894 229H852V285H524"/><path d="M831 215H862V397H884" stroke-dasharray="10 8"/></g>
+<g fill="#75c7b5"><path d="M616 190l12 8-12 8z"/><path d="M880 188l12 8-12 8z"/><path d="M880 389l12 8-12 8z"/></g>
+<text x="44" y="562" fill="#f1c0a9" font-family="monospace" font-size="12">NO GAS ENGINE, BOILER OR ELECTRICITY OUTPUT IS INCLUDED IN THIS MODEL.</text>
+<text x="44" y="586" fill="#9cb4b3" font-family="monospace" font-size="11">SCHEMATIC ONLY · FINAL VESSEL, PIPING, PRESSURE RELIEF AND SAFE STATES ARE SPECIALIST ENGINEERING SCOPE</text>
+</svg>

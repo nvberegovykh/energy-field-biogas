@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 390" role="img" aria-labelledby="title desc">
+<title id="title">Three-kilogram-per-day gross methane energy and screening heat-loss ranges</title><desc id="desc">At three kilograms of wet food waste per day, modeled gross methane energy is 1.55 to 2.47 kilowatt-hours per day. A hypothetical M03 envelope heat-loss screen is 1.57 to 3.14 kilowatt-hours per day at 20 degrees Celsius ambient, or 4.19 to 8.38 kilowatt-hours per day at minus 5 degrees ambient. Ranges overlap or heat loss exceeds the gas potential.</desc>
+<rect width="1200" height="390" rx="22" fill="#102c3b"/>
+<text x="40" y="43" fill="#8ed8c9" font-family="monospace" font-size="14" letter-spacing="1.5">3 KG WET FEED / DAY · SCREENING RANGES · kWh/day</text>
+<g font-family="Arial,sans-serif" font-size="15" fill="#e7efea">
+ <text x="42" y="113">Gross methane LHV</text><text x="42" y="198">M03 shell loss · 20°C room</text><text x="42" y="283">M03 shell loss · −5°C sensitivity</text>
+</g>
+<g stroke="#506a70" stroke-width="1">
+ <path d="M300 80V310M486.7 80V310M673.3 80V310M860 80V310M1046.7 80V310" stroke-dasharray="4 7"/>
+ <path d="M300 312H1125" stroke="#8da7a4"/>
+</g>
+<g fill="#9eb4b1" font-family="monospace" font-size="12" text-anchor="middle">
+ <text x="300" y="340">0</text><text x="486.7" y="340">2</text><text x="673.3" y="340">4</text><text x="860" y="340">6</text><text x="1046.7" y="340">8</text><text x="1125" y="340">8.8</text>
+</g>
+<g>
+ <rect x="444.7" y="92" width="85.9" height="28" rx="14" fill="#75c7b5"/><circle cx="444.7" cy="106" r="6" fill="#e9f5ef"/><circle cx="530.6" cy="106" r="6" fill="#e9f5ef"/>
+ <rect x="446.5" y="177" width="146.5" height="28" rx="14" fill="#d3a362"/><circle cx="446.5" cy="191" r="6" fill="#fff0d3"/><circle cx="593" cy="191" r="6" fill="#fff0d3"/>
+ <rect x="690.1" y="262" width="390.9" height="28" rx="14" fill="#c88372"/><circle cx="690.1" cy="276" r="6" fill="#f7ddd4"/><circle cx="1081" cy="276" r="6" fill="#f7ddd4"/>
+</g>
+<g fill="#eff3ee" font-family="monospace" font-size="12">
+ <text x="540" y="111">1.55–2.47</text><text x="603" y="196">1.57–3.14</text><text x="1092" y="281">4.19–8.38</text>
+</g>
+<text x="40" y="372" fill="#f1c0a9" font-family="monospace" font-size="11">RANGE COMPARISON ONLY · NOT A NET-ENERGY OR USABLE-OUTPUT FORECAST</text>
+</svg>

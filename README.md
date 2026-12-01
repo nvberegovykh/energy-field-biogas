@@ -24,7 +24,7 @@ NYC Local Laws 92 and 94 currently define sustainable roofing zones around solar
 4. Meter mass, energy, heat, water, operating burden, and residue quality.
 5. Publish evidence and policy questions before considering deployment.
 
-See the [end-to-end concept map](docs/end-to-end-concept.md), [kitchen intake-unit brief](docs/kitchen-unit.md), [equipment estimate and research funding](docs/funding-estimate.md), [system architecture](docs/architecture.md), [research plan](docs/research-plan.md), [NYC policy note](docs/nyc-policy.md), [procurement gates](docs/procurement.md), and [safety scope](docs/safety.md).
+See the [end-to-end concept map](docs/end-to-end-concept.md), [kitchen intake-unit brief](docs/kitchen-unit.md), [literature-bounded energy pre-model + measurement plan](docs/energy-premodel.md), [equipment estimate and research funding](docs/funding-estimate.md), [system architecture](docs/architecture.md), [research plan](docs/research-plan.md), [NYC policy note](docs/nyc-policy.md), [procurement gates](docs/procurement.md), and [safety scope](docs/safety.md).
 
 ## Run locally
 
