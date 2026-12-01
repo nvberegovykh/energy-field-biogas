@@ -49,6 +49,16 @@ For a sensitivity check only, assume an overall enclosure U-value of 0.5–1.0 W
 
 At 3 kg/day feed, the gross methane LHV screen (1.55–2.47 kWh/day) is already comparable to the 20°C full-box heat-loss range and below the −5°C outdoor sensitivity. At 5 kg/day, the gross range is 2.58–4.11 kWh/day, which still does not clear the outdoor sensitivity range. The real vessel may have a smaller active surface than the enclosure, and thermal bridges, airflow, process heat, mixing, pumping, controls, gas cleaning, downtime and the use of dilution water are not modeled. Because the vessel, insulation and operating location are undefined, this comparison cannot establish a net balance.
 
+## Household-scale reference (illustrative three-home case)
+
+To make the gross potential legible at building scale, consider a simple allocation: **three households supply 3 kg/day total**, or **1 kg/day per household**. Dividing the existing 1 kg/day model scenario by that household allocation gives **189–300 kWh/year of gross methane LHV per household** (assuming continuous operation for 365 days). This is not an observed household food-waste rate or a recommended reactor loading.
+
+For a New York reference, EIA's 2020 RECS table reports **6,916 kWh/year of site electricity per New York household**. On a raw energy-content scale, 189–300 kWh is **about 2.7–4.3%** of that annual electricity benchmark. The comparison is only a scale marker: modeled methane LHV is chemical fuel energy, while the EIA figure is electricity consumed at the home. There is no defined conversion equipment, conversion efficiency, export connection, or validated household feed allocation. It must not be presented as 2.7–4.3% bill savings or electricity offset.
+
+The screening model also estimates total M03 enclosure heat loss of 574–1,148 kWh/year at 20°C room temperature and 1,530–3,060 kWh/year at −5°C ambient for the 3 kg/day case. Divided by three households, that is roughly **191–383 kWh/household/year indoors** or **510–1,020 kWh/household/year in the cold outdoor sensitivity**. The indoor thermal demand is already comparable to or above the gross methane potential per household. This highlights why no positive building-energy contribution is established.
+
+The EIA benchmark is from [Table CE8.5.M.2020, New York row](https://www.eia.gov/consumption/residential/data/2020/c%26e/pdf/CE8.5.M.2020.AverageSiteElectricityConsumption.pdf#page=5), an EIA Residential Energy Consumption Survey estimate.
+
 ## What the result says—and does not say
 
 - A warm feedstock and well-insulated, sheltered pilot could change the heat balance materially.
